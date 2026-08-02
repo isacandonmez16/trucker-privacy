@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Trucker — Privacy Policy</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: #0B0B0F;
+    background: #F4F5F7;
+    margin: 0;
+    padding: 32px 20px;
+  }
+  main {
+    max-width: 780px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 16px;
+    padding: 32px 28px;
+    box-shadow: 0 2px 12px rgba(11,18,32,.05);
+  }
+  h1 { font-size: 32px; letter-spacing: -0.5px; margin: 0 0 8px; }
+  h2 { font-size: 20px; letter-spacing: -0.2px; margin: 32px 0 10px; }
+  .meta { color: #5E6272; font-size: 14px; margin-bottom: 20px; }
+  a { color: #2563EB; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #EBECF0; vertical-align: top; }
+  th { background: #F5F5F7; font-weight: 600; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  hr { border: none; border-top: 1px solid #EBECF0; margin: 32px 0; }
+  .contact { background: #F5F5F7; border-radius: 12px; padding: 16px 18px; }
+  .contact strong { display: block; font-size: 16px; margin-bottom: 4px; }
+  footer { text-align: center; color: #9098A6; font-size: 12px; margin-top: 24px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Trucker — Privacy Policy</h1>
+  <p class="meta"><strong>Effective date:</strong> 2026-07-31 &nbsp;·&nbsp; <strong>Last updated:</strong> 2026-07-31</p>
+
+  <p>Trucker (“we”, “the app”) helps drivers, dispatchers and brokers track loads, expenses and earnings. This document explains what data the app collects, why, and your rights.</p>
+  <p>If you have any questions, contact us at <a href="mailto:isacandonmez16@gmail.com">isacandonmez16@gmail.com</a>.</p>
+
+  <h2>1. Data we collect</h2>
+  <table>
+    <thead><tr><th>Data</th><th>Purpose</th><th>When collected</th></tr></thead>
+    <tbody>
+      <tr><td>Full name</td><td>Personalising your dashboard</td><td>On sign-up</td></tr>
+      <tr><td>Email address</td><td>Authentication + account recovery</td><td>On sign-up / Google sign-in</td></tr>
+      <tr><td>Password (hashed)</td><td>Authentication</td><td>On sign-up (email flow only)</td></tr>
+      <tr><td>Role (Driver / Owner-operator)</td><td>Tailored earnings breakdown</td><td>You choose in profile</td></tr>
+      <tr><td>Load details (load number, company, broker email, pickup/dropoff, gross, miles, etc.)</td><td>Store your own operational data</td><td>When you create a load</td></tr>
+      <tr><td>Expense entries (amount, category, date, description, optional receipt photo)</td><td>Track your expenses</td><td>When you add an expense</td></tr>
+      <tr><td>Photos (pickup / dropoff documents, receipts)</td><td>Attach evidence to loads / expenses</td><td>Only when you tap take/select photo</td></tr>
+      <tr><td>Push notification token (Expo push token)</td><td>Deliver load-related notifications</td><td>When you grant notification permission</td></tr>
+    </tbody>
+  </table>
+  <p>We <strong>do not</strong> collect: location (background GPS), contacts/calendar/health/banking data, advertising identifiers, or data from other apps.</p>
+
+  <h2>2. Permissions we request</h2>
+  <ul>
+    <li><strong>Camera</strong> — only when you tap “Take photo” to capture a receipt or delivery document. Not used in the background.</li>
+    <li><strong>Photo library</strong> — only when you tap “Pick from library” to attach an existing photo.</li>
+    <li><strong>Notifications</strong> — to inform you about new load requests. You can revoke this at any time in system settings.</li>
+  </ul>
+
+  <h2>3. How your data is stored</h2>
+  <ul>
+    <li>All data is stored on our secure servers (MongoDB, encrypted at rest by the hosting provider).</li>
+    <li>Authentication tokens are stored locally on your device using platform-secure storage (AsyncStorage / Keychain).</li>
+    <li>Passwords are stored only as one-way bcrypt hashes; we cannot see your password.</li>
+    <li>Photos are stored as base64 payloads within your load / expense records — visible only to you.</li>
+  </ul>
+
+  <h2>4. Third parties</h2>
+  <ul>
+    <li><strong>Emergent</strong> (hosting infrastructure) — processes app data on our behalf.</li>
+    <li><strong>Google Sign-In</strong> (via Emergent-managed OAuth) — used only if you choose “Continue with Google”. We receive your email and name from Google; we never see your Google password.</li>
+    <li><strong>Firebase Cloud Messaging / Apple Push Notification service</strong> — used to deliver push notifications; only the push token is shared, not the notification content.</li>
+  </ul>
+  <p>We do <strong>not</strong> sell your data or share it with advertisers.</p>
+
+  <h2>5. Data retention &amp; deletion</h2>
+  <ul>
+    <li>Your data is kept as long as your account is active.</li>
+    <li>You can <strong>delete your account</strong> from <em>Profile → Hesabımı sil</em> at any time. This immediately and permanently erases your user record, all loads, all expenses and push notification tokens.</li>
+    <li>Backups are rotated within 30 days of the deletion.</li>
+  </ul>
+  <p>If you need help deleting your account from outside the app, email <a href="mailto:isacandonmez16@gmail.com">isacandonmez16@gmail.com</a> and we will action it within 7 business days.</p>
+
+  <h2>6. Children</h2>
+  <p>Trucker is intended for professional users aged 18 or over. We do not knowingly collect data from anyone under 18.</p>
+
+  <h2>7. Your rights (GDPR / KVKK / CCPA)</h2>
+  <ul>
+    <li>Request a copy of your data</li>
+    <li>Request corrections</li>
+    <li>Request deletion (also available in-app: <em>Profile → Hesabımı sil</em>)</li>
+    <li>Withdraw consent for notifications at any time</li>
+  </ul>
+  <p>Contact <a href="mailto:isacandonmez16@gmail.com">isacandonmez16@gmail.com</a> to exercise these rights.</p>
+
+  <h2>8. Security</h2>
+  <p>We use HTTPS for all traffic, hashed passwords (bcrypt), and JWT-signed session tokens. We periodically review our security practices, but no online service is 100% secure — please use a strong, unique password.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>We may update this Privacy Policy from time to time. When we do, we will update the “Last updated” date at the top and, where required by law, notify you in-app.</p>
+
+  <h2>10. Contact</h2>
+  <div class="contact">
+    <strong>ISACAN DONMEZ</strong>
+    Email: <a href="mailto:isacandonmez16@gmail.com">isacandonmez16@gmail.com</a>
+  </div>
+
+  <hr />
+  <footer>
+    This Privacy Policy is provided for the Trucker mobile application, published on the Apple App Store and Google Play Store.
+  </footer>
+</main>
+</body>
+</html>
